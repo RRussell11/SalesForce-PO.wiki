@@ -1,0 +1,19 @@
+#Kanban methodology
+## First Week
+ *Explaining the process of Week- working on this APP/project0
+* Design a Front- App for the user of pet-lovers, including showrooms, adoptions, shelters, and other services.
+* Design Planning: About one week, made use of various research online, set technology, and others,
+* Progress: During the first two days, I expend time mostly developing and managing API technical details
+* Next phase starts working with analyses, tests, and visualization.
+* Here are some tools that I have used: VS, Figma (layouts, specifications as devices where it would display, 
+* Showing one good example for smartphone Galaxy S8, Windows(pcs).
+## This Week’s Commitments
+* Reading, testing 
+* Outcomes: Develop other features of the same project to add additional pets, now choosing Cats.
+* Tests, layout, in this advanced phase (using Code Pen); so, this part of the project is being demonstrated on the screenshots.
+* PowerPoint presentation development, focus point on the Consuming API structural, composition, 
+* And architecture layout.
+* The various phases of the API: Design, Implementation, Analysis, Testing, etc.
+
+
+
