@@ -15,8 +15,9 @@
 * And architecture layout.
 * The various phases of the API: Design, Implementation, Analysis, Testing, etc.
 
-Implementation Example:
- ****Troubleshooting:** Below are some specifications, which seeks changes, bugs repair, implements
+**Implementation Example:**
+ ******Troubleshooting:****** Below are some specifications, which seek changes, bugs repair, implements
+
 +++js. file..problems+++
 1.  createBreedList(data.message)=> Resolve
 
